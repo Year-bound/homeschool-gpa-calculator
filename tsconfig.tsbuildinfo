@@ -1,0 +1,1 @@
+{"root":["./src/main.tsx","./src/components/courserow.tsx","./src/components/gpacalculator.tsx","./src/components/printsheet.tsx","./src/components/segmented.tsx","./src/lib/gpa.test.ts","./src/lib/gpa.ts","./src/lib/grades.ts","./src/lib/store.ts","./src/lib/types.ts","./vite.config.ts"],"errors":true,"version":"6.0.3"}
